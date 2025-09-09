@@ -73,12 +73,17 @@ Admin panel:
 👉 http://127.0.0.1:8000/admin/
 
 📦 Requirements
+
 requirements.txt
 
 Django>=5.0,<6.0
+
 Pillow>=10.0.0
+
 django-crispy-forms>=2.0
+
 crispy-bootstrap5>=0.7
+
 
 🔮 Future Enhancements
 
